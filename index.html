@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Questionnaire PFE - Triage Pédiatrique</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; max-width: 800px; margin: 20px auto; padding: 20px; color: #333; }
+        h1, h2 { color: #2c3e50; border-bottom: 2px solid #eee; padding-bottom: 10px; }
+        .section { background: #f9f9f9; padding: 15px; border-radius: 8px; margin-bottom: 20px; }
+        .question { margin-bottom: 15px; font-weight: bold; }
+        .options { margin-bottom: 20px; font-weight: normal; }
+        table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+        th, td { border: 1px solid #ddd; padding: 10px; text-align: center; }
+        th { background: #f2f2f2; }
+        textarea { width: 100%; height: 100px; }
+        button { background: #3498db; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h1>Pratiques Infirmières Avancées en Triage Pédiatrique</h1>
+    <p>Étude PFE - UM6SS | HUIM6 Bouskoura [cite: 4, 5]</p>
+    <p><em>Ce questionnaire est anonyme et confidentiel[cite: 6].</em></p>
+
+    <form>
+        <div class="section">
+            <h2>I. Données Socio-Professionnelles</h2>
+            <div class="question">Q1. Quel est votre sexe ? [cite: 10]</div>
+            <div class="options">
+                <input type="radio" name="q1"> Masculin [cite: 11]
+                <input type="radio" name="q1"> Féminin [cite: 12]
+            </div>
+            
+            <div class="question">Q2. Tranche d'âge : [cite: 14]</div>
+            <div class="options">
+                <input type="radio" name="q2"> 20-30 ans [cite: 16]
+                <input type="radio" name="q2"> 31-40 ans [cite: 17]
+                <input type="radio" name="q2"> 41-50 ans [cite: 18]
+                <input type="radio" name="q2"> +50 ans [cite: 19]
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>II. Activités au Triage</h2>
+            <p>Fréquence de 1 (Jamais) à 5 (Toujours) [cite: 37, 41]</p>
+            <table>
+                <tr>
+                    <th>Activité</th>
+                    <th>1</th><th>2</th><th>3</th><th>4</th><th>5</th>
+                </tr>
+                <tr>
+                    <td>Évaluation état général [cite: 42]</td>
+                    <td><input type="radio" name="q8"></td><td><input type="radio" name="q8"></td><td><input type="radio" name="q8"></td><td><input type="radio" name="q8"></td><td><input type="radio" name="q8"></td>
+                </tr>
+                <tr>
+                    <td>Mesure constantes vitales [cite: 49]</td>
+                    <td><input type="radio" name="q9"></td><td><input type="radio" name="q9"></td><td><input type="radio" name="q9"></td><td><input type="radio" name="q9"></td><td><input type="radio" name="q9"></td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="section">
+            <h2>III. Pratiques Avancées</h2>
+            <div class="question">Q19. Votre rôle correspond-il à une IPA ? [cite: 128, 129]</div>
+            <div class="options">
+                <input type="radio" name="q19"> Oui [cite: 130] 
+                <input type="radio" name="q19"> Non [cite: 133]
+            </div>
+        </div>
+
+        <button type="button" onclick="alert('Ceci est une prévisualisation. Pour collecter les données, utilisez Google Forms.')">Soumettre</button>
+    </form>
+</body>
+</html>
